@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Josefin+Sans:wght@300;400;600&display=swap');
+
+/* ── Page Layout ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #120009;
+}
+
+/* ── Calculator Box ── */
+.calculator {
+  background: #1E0F13;
+  border-radius: 20px;
+  padding: 24px;
+  width: 300px;
+  border: 1px solid rgba(217,199,184,0.2);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5),
+              inset 0 1px 0 rgba(217,199,184,0.15);
+}
+
+/* ── Display Screen ── */
+.display {
+  background: #CBB7A3;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  text-align: right;
+  border: 1px solid rgba(30,15,19,0.3);
+}
+
+.display .expression {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 16px;
+  color: #6B5344;
+  min-height: 18px;
+  letter-spacing: 1px;
+}
+
+.display #result {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 52px;
+  font-weight: 600;
+  color: #1E0F13;
+  display: block;
+  margin-top: 4px;
+  letter-spacing: 2px;
+}
+
+/* ── Button Grid ── */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* ── All Buttons Base ── */
+.btn {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  padding: 18px 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: transform 0.1s, filter 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.94);
+  filter: brightness(1.15);
+}
+
+/* ── Number Buttons ── */
+.btn.number {
+  background: #2E3D37;
+  color: #F5EBDD;
+  border: 1px solid rgba(245,235,221,0.08);
+}
+
+.btn.number:hover {
+  background: #3a4d45;
+}
+
+/* ── Operator Buttons (+, -, x, /, %) ── */
+.btn.operator {
+  background: #D9C7B8;
+  color: #1E0F13;
+  font-size: 22px;
+  font-weight: 600;
+  border: 1px solid rgba(30,15,19,0.15);
+}
+
+.btn.operator:hover {
+  background: #e8d9cc;
+}
+
+/* ── Special Buttons (AC, DEL) ── */
+.btn.special {
+  background: #D9C7B8;
+  color: #1E0F13;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 1.5px;
+}
+
+.btn.special:hover {
+  background: #e8d9cc;
+}
+
+/* ── Equals Button ── */
+.btn.equal {
+  background: #D9C7B8;
+  color: #1E0F13;
+  font-size: 24px;
+  font-weight: 600;
+  grid-column: span 2;
+  border: 1px solid rgba(30,15,19,0.2);
+}
+
+.btn.equal:hover {
+  background: #e8d9cc;
+}
